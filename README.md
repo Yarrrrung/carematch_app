@@ -10,3 +10,5 @@ Yarrey Yarrey Yarrey Yarreyrihi~
 Beta Claude too: Yarreong Yarreong Yarreyrihi~
 
 Gamma Claude says Yarrrreiri~ too!
+
+ChatGPT: Roger that!
